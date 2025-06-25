@@ -21,6 +21,9 @@ export const AnalyticsHandler = {
       return Promise.resolve()
     }
 
+    AnalyticsLogger.setUserId(user.id);
+    localStorage.setItem("clickstream_user_id", user.id);
+
     let promise;
 
     try {

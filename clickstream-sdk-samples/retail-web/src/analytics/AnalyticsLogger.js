@@ -14,6 +14,22 @@ export const AnalyticsLogger = {
     attributes = attributes ?? {}
     const {["items"]: items, ...mAttributes} = attributes;
 
+   try {
+    const currentUser = JSON.parse(localStorage.getItem("currentUser"));
+    if (currentUser) {
+      mAttributes["userId"] = currentUser.id;
+      mAttributes["username"] = currentUser.username;
+      mAttributes["email"] = currentUser.email;
+      mAttributes["firstName"] = currentUser.first_name;
+      mAttributes["lastName"] = currentUser.last_name;
+      mAttributes["gender"] = currentUser.gender
+      mAttributes["age"] = currentUser.age;
+      mAttributes["persona"] = currentUser.persona;
+    }
+   } catch (e) {
+    console.warn("Error parsing currentUser from localStorage", e);
+   }
+
     // Clickstream Analytics SDK
     if (this.clickstreamEnabled()) {
       ClickstreamAnalytics.record({
