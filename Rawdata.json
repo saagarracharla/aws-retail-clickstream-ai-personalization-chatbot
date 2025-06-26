@@ -1,0 +1,1530 @@
+RAW DATA: [
+{
+    "event_type": "product_exposure",
+    "event_id": "ee43e74b-22aa-42a3-b8ff-daa944739b45",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959285676,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "25f47b5f-b4c7-4233-ad13-184da65d9bc8",
+            "name": "Sturdy Connectivity Cable",
+            "category": "electronics",
+            "price": 5.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 5.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1836330,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "f5613529-ccaf-43fc-8734-7e6a4162eb15",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959285676,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "bc24f94d-c4c3-4378-bf8b-0455ef1aa72b",
+            "name": "Durable Braided USB Cable",
+            "category": "electronics",
+            "price": 5.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 5.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1836330,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "f934e336-319b-4dd8-a16d-2a643650751d",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959285709,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "5e1679f5-2a52-44be-8453-760bf61d43b4",
+            "name": "French Cookbook",
+            "category": "books",
+            "price": 42.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 42.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1836363,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "9f590d83-4fa1-46c1-9930-2a46061415f3",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959285709,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "b740e07e-f890-4ace-8c97-4dc4cf1d173b",
+            "name": "French Cuisine Mastery in Your Kitchen",
+            "category": "books",
+            "price": 19.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 19.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1836363,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "4904542a-137e-46a6-8976-0d55e6c003d7",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959285743,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "4f13bb6a-20f0-4067-a33d-6585b3cd26f2",
+            "name": "Spice Up Your Kitchen with Chinese",
+            "category": "books",
+            "price": 26.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 26.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1836396,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "a1fd316e-1dd3-40d9-8e33-e795c3fadc00",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959285743,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "31eef6b5-781e-4353-a851-d73ff9c22f9a",
+            "name": "Chinese Cuisine at Home Cookbook",
+            "category": "books",
+            "price": 52.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 52.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1836397,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "e8174399-3e10-4a08-b85d-9eb9ef8fc9b6",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959285776,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "8c64c1c1-87fc-4a95-b3cc-1d13f0f54db7",
+            "name": "Inspiring Grand Piano - Elegant and Expressive",
+            "category": "instruments",
+            "price": 96.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 96.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1836430,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "5551d14e-842d-46da-87cd-3a930489dc45",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959285776,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "daafaaa1-d549-4f57-a085-37113d42975d",
+            "name": "Inspiring Musical Passion Grand Piano",
+            "category": "instruments",
+            "price": 465.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 465.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1836430,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "adc5b034-177e-4491-8066-05ae87241c36",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959285809,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "168cc760-2d97-4a6e-9cf6-515996151b1d",
+            "name": "Resonant Grand Piano - Exquisite Handcrafted Tone",
+            "category": "instruments",
+            "price": 198.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 198.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1836463,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "91030a11-ecdd-4997-8feb-69fbbb31c700",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959285809,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "b1b9c461-26c2-4769-b017-0791b467acf3",
+            "name": "Vibrant Grand Piano with Resonant Sound",
+            "category": "instruments",
+            "price": 146.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 146.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1836463,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "3883f7d1-2bf1-4e49-a4ad-418841900427",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959286776,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "31eef6b5-781e-4353-a851-d73ff9c22f9a",
+            "name": "Chinese Cuisine at Home Cookbook",
+            "category": "books",
+            "price": 52.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 52.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1837430,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "4579395f-b5a3-45ab-b248-94bf3ee0bdbb",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959286776,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "4f13bb6a-20f0-4067-a33d-6585b3cd26f2",
+            "name": "Spice Up Your Kitchen with Chinese",
+            "category": "books",
+            "price": 26.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 26.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1837430,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "2a9682b3-7dae-462d-aa34-c0a2b623798c",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959286809,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "5e1679f5-2a52-44be-8453-760bf61d43b4",
+            "name": "French Cookbook",
+            "category": "books",
+            "price": 42.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 42.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1837463,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "9f474d5b-d08f-4271-9e96-d50e8f0453fe",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959286810,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "b740e07e-f890-4ace-8c97-4dc4cf1d173b",
+            "name": "French Cuisine Mastery in Your Kitchen",
+            "category": "books",
+            "price": 19.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 19.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1837464,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "188cf913-d460-4090-8bc7-2ef067a4fb2f",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959286834,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "25f47b5f-b4c7-4233-ad13-184da65d9bc8",
+            "name": "Sturdy Connectivity Cable",
+            "category": "electronics",
+            "price": 5.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 5.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1837488,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "af0aab02-c9d6-4540-925c-3dae1a9eb1a6",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959286835,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "bc24f94d-c4c3-4378-bf8b-0455ef1aa72b",
+            "name": "Durable Braided USB Cable",
+            "category": "electronics",
+            "price": 5.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 5.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1837489,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "be103d32-dd1d-4bff-855c-c6bf63b6096d",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959286860,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "5d6929a4-570d-4eaa-a0c4-4b1aa350add6",
+            "name": "Superior Connectivity Cable",
+            "category": "electronics",
+            "price": 16.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 16.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1837513,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "d6e874a9-ded1-4665-a367-242198a12dce",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959286860,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "c0abd282-4bc0-4bbd-936a-9b5ad0c2eeb7",
+            "name": "Flexible Sturdy Electronics Cable",
+            "category": "electronics",
+            "price": 10.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_product_recs",
+        "value": 10.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1837514,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "0abe134e-dfc3-4547-801c-4142eeb15527",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959286893,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "6bd74f2d-90c0-4ca6-9663-f3bbe9bf405b",
+            "name": "Sleek Dark Red Men's Jacket",
+            "category": "apparel",
+            "price": 150.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_featured_rerank",
+        "value": 150.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1837547,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "product_exposure",
+    "event_id": "d1d0ac77-5149-4d20-bf1c-ea7de1157bf4",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959286893,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "2b67230f-dc22-462e-9afe-c9e459f74093",
+            "name": "Earthy Tan Handbag for Free Spirits",
+            "category": "accessories",
+            "price": 78.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_featured_rerank",
+        "value": 78.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1837547,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "_user_engagement",
+    "event_id": "023f881b-5353-4408-bbc4-c3c39f680094",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959287620,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "_engagement_time_msec": 3178,
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1838274,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/product/6bd74f2d-90c0-4ca6-9663-f3bbe9bf405b?feature=home_featured_rerank",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "_page_view",
+    "event_id": "5d00d655-057c-4961-ab75-27dade0fe768",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959287621,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1838275,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/product/6bd74f2d-90c0-4ca6-9663-f3bbe9bf405b?feature=home_featured_rerank",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080",
+        "_page_referrer": "http://localhost:8080/",
+        "_page_referrer_title": "Retail Demo Store",
+        "_entrances": 0,
+        "_previous_timestamp": 1750959238963,
+        "_engagement_time_msec": 3178
+    }
+}
+,
+{
+    "event_type": "view_item",
+    "event_id": "2188d744-e4fe-4f78-a96d-78581293223d",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959287631,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "id": "6bd74f2d-90c0-4ca6-9663-f3bbe9bf405b",
+            "name": "Sleek Dark Red Men's Jacket",
+            "category": "apparel",
+            "quantity": 1,
+            "price": 150.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "currency": "USD",
+        "event_category": "home_featured_rerank",
+        "value": 150.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1838285,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/product/6bd74f2d-90c0-4ca6-9663-f3bbe9bf405b?feature=home_featured_rerank",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+,
+{
+    "event_type": "add_to_cart",
+    "event_id": "57c6cab8-e75f-4792-8eb5-1d0f30dd981f",
+    "device_id": "a3b54bb0-9b57-4346-9aa2-bda39ff51728",
+    "unique_id": "06f477ef-8cdb-4215-9b28-fae1bee3441d",
+    "app_id": "shopping",
+    "timestamp": 1750959288465,
+    "host_name": "localhost",
+    "locale": "en-US",
+    "system_language": "en",
+    "country_code": "US",
+    "zone_offset": -14400000,
+    "make": "Gecko",
+    "platform": "Web",
+    "screen_height": 982,
+    "screen_width": 1512,
+    "viewport_height": 823,
+    "viewport_width": 467,
+    "sdk_name": "aws-solution-clickstream-sdk",
+    "sdk_version": "0.12.1",
+    "items": [
+        {
+            "item_id": "6bd74f2d-90c0-4ca6-9663-f3bbe9bf405b",
+            "item_name": "Sleek Dark Red Men's Jacket",
+            "item_category": "apparel",
+            "price": 150.99
+        }
+    ],
+    "user": {
+        "_user_first_touch_timestamp": {
+            "value": 1750739207140,
+            "set_timestamp": 1750739207140
+        }
+    },
+    "attributes": {
+        "event_category": "home_featured_rerank",
+        "currency": "USD",
+        "value": 150.99,
+        "userId": "380",
+        "username": "user380",
+        "email": "michael.smith@example.com",
+        "firstName": "Michael",
+        "lastName": "Smith",
+        "gender": "M",
+        "age": 28,
+        "persona": "instruments_books_electronics",
+        "_traffic_source_source": "amazon",
+        "_traffic_source_medium": "cpc",
+        "_traffic_source_campaign": "summer_promotion",
+        "_traffic_source_campaign_id": "summer_promotion_01",
+        "_traffic_source_term": "running_shoes",
+        "_traffic_source_content": "banner_ad_1",
+        "_traffic_source_clid": "amazon_ad_123",
+        "_traffic_source_clid_platform": "amazon_ads",
+        "_session_id": "bee3441d-20250626-170409346",
+        "_session_start_timestamp": 1750957449346,
+        "_session_duration": 1839119,
+        "_session_number": 14,
+        "_page_title": "Retail Demo Store",
+        "_page_url": "http://localhost:8080/product/6bd74f2d-90c0-4ca6-9663-f3bbe9bf405b?feature=home_featured_rerank",
+        "_latest_referrer": "http://localhost:8080/category/footwear",
+        "_latest_referrer_host": "localhost:8080"
+    }
+}
+]
