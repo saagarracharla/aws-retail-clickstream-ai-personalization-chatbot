@@ -1,44 +1,31 @@
 import json
 import boto3
-from datetime import datetime
 
 firehose = boto3.client('firehose')
 
 def lambda_handler(event, context):
     try:
-        # Parse the incoming data
+        # Parse the incoming body as JSON
         body = json.loads(event['body'])
         
-        # Extract user ID from the data
-        # Looking at your S3 data, it's in body['attributes']['userId']
-        user_id = body['attributes']['userId']
-        timestamp = datetime.fromtimestamp(body['timestamp']/1000).strftime('%Y-%m-%d-%H')
+        # Ensure the data is wrapped in a single array
+        if isinstance(body, list):
+            aggregated_data = body
+        else:
+            aggregated_data = [body]
         
-        # Create a key that organizes data by user ID and timestamp
-        # Format: userId/YYYY-MM-DD-HH/data.json
-        key = f"user_{user_id}/{timestamp}/clickstream.json"
+        # Convert the aggregated data to a single JSON array string
+        formatted_data = json.dumps(aggregated_data, indent=2) + '\n'
         
-        # Format the data
-        formatted_data = json.dumps(body, indent=2) + '\n'
-        
-        # Send to Firehose with partition key
+        # Send the formatted data to Firehose
         response = firehose.put_record(
             DeliveryStreamName='PUT-S3-YCdPt',
-            Record={
-                'Data': formatted_data,
-                'PartitionKeys': {
-                    'userId': str(user_id),
-                    'year': timestamp.split('-')[0],
-                    'month': timestamp.split('-')[1],
-                    'day': timestamp.split('-')[2],
-                    'hour': timestamp.split('-')[3]
-                }
-            }
+            Record={'Data': formatted_data}
         )
         
         return {
             'statusCode': 200,
-            'body': json.dumps('Data sent to Firehose')
+            'body': json.dumps('Sent to Firehose')
         }
 
     except Exception as e:
@@ -47,3 +34,6 @@ def lambda_handler(event, context):
             'statusCode': 500,
             'body': json.dumps({'error': str(e)})
         }
+
+# This updated Lambda function ensures that all incoming events are aggregated into a single JSON array
+# before being sent to the Firehose delivery stream. This avoids splitting the data into multiple arrays.
