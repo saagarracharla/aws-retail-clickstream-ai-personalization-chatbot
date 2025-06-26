@@ -24,10 +24,12 @@ def lambda_handler(event, context):
             for field in FIELDS_TO_REMOVE:
                 record.pop(field, None)
 
+            print("Lambda triggered")
+
             # Send to Firehose
             firehose.put_record(
-                DeliveryStreamName='clickstream-clean-partitioned',
-                Record={'Data': json.dumps(record) + '\n'}
+                DeliveryStreamName='ClickStream-clean-partitioned',
+                Record={'Data': json.dumps(record, indent=2) + '\n'}
             )
 
         return {

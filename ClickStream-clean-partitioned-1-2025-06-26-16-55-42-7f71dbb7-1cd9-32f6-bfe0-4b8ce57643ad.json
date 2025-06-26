@@ -1,0 +1,5312 @@
+{
+  "event_type": "view_item",
+  "event_id": "b08585d4-3d8a-4950-8990-a5424b54b415",
+  "app_id": "shopping",
+  "timestamp": 1750963758028,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "8098e201-83ec-410d-8f6d-0ef0694f06e6",
+      "name": "Sturdy Tool Set for Any Task",
+      "category": "tools",
+      "quantity": 1,
+      "price": 8.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "product_detail_related",
+    "value": 8.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 519240,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/product/8098e201-83ec-410d-8f6d-0ef0694f06e6?feature=product_detail_related",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "df7d7b6d-90f2-4429-b3d6-03508d0bcf50",
+  "app_id": "shopping",
+  "timestamp": 1750963758049,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "59a91997-1077-4df0-97a7-0d05dea0042b",
+      "name": "Sturdy Steel Saw Slices Wood Smoothly",
+      "category": "tools",
+      "price": 22.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "product_detail_related",
+    "value": 22.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 519261,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/product/8098e201-83ec-410d-8f6d-0ef0694f06e6?feature=product_detail_related",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "98028eed-ecfb-414b-8879-d284a5d9c9d3",
+  "app_id": "shopping",
+  "timestamp": 1750963758049,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "ae9a56ef-5dca-4ee9-b671-aaac2521613e",
+      "name": "Durable Stainless Steel Slicing Knife",
+      "category": "tools",
+      "price": 14.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "product_detail_related",
+    "value": 14.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 519261,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/product/8098e201-83ec-410d-8f6d-0ef0694f06e6?feature=product_detail_related",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "e3847ba3-d650-4d53-82da-8f05c944401d",
+  "app_id": "shopping",
+  "timestamp": 1750963758049,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "d3707d88-756b-4937-b0d4-d7c84e4cc14e",
+      "name": "Durable Offset Wrench Grips Tight Spaces",
+      "category": "tools",
+      "price": 11.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "product_detail_related",
+    "value": 11.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 519261,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/product/8098e201-83ec-410d-8f6d-0ef0694f06e6?feature=product_detail_related",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "040e5a18-d19d-463e-9bd5-c25a7b657792",
+  "app_id": "shopping",
+  "timestamp": 1750963758050,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "41fcefca-7208-4a6d-8c75-7b8139c769df",
+      "name": "Sturdy Plier Grips and Cuts",
+      "category": "tools",
+      "price": 17.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "product_detail_related",
+    "value": 17.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 519262,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/product/8098e201-83ec-410d-8f6d-0ef0694f06e6?feature=product_detail_related",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "view_item",
+  "event_id": "d6acd138-5d1e-4d0c-96bc-4e0505950b8e",
+  "app_id": "shopping",
+  "timestamp": 1750963759323,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "59a91997-1077-4df0-97a7-0d05dea0042b",
+      "name": "Sturdy Steel Saw Slices Wood Smoothly",
+      "category": "tools",
+      "quantity": 1,
+      "price": 22.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "product_detail_related",
+    "value": 22.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 520535,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/product/59a91997-1077-4df0-97a7-0d05dea0042b?feature=product_detail_related",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "46bdd088-783a-4435-a6ec-40da0b38a8aa",
+  "app_id": "shopping",
+  "timestamp": 1750963759337,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "a58cc0a2-d54f-4e5a-85e7-e8c530592b76",
+      "name": "Sturdy Hammer for Precision Strikes",
+      "category": "tools",
+      "price": 23.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "product_detail_related",
+    "value": 23.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 520549,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/product/59a91997-1077-4df0-97a7-0d05dea0042b?feature=product_detail_related",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "c59b43bf-aa31-4019-a6b1-e50ef8655e58",
+  "app_id": "shopping",
+  "timestamp": 1750963759338,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "89b22997-f0a4-4846-9683-2d10f65bb45a",
+      "name": "Sturdy Acme Hammer Drives Nails",
+      "category": "tools",
+      "price": 16.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "product_detail_related",
+    "value": 16.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 520550,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/product/59a91997-1077-4df0-97a7-0d05dea0042b?feature=product_detail_related",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "10d5e0a9-10f2-44b2-96df-701c448ba4d8",
+  "app_id": "shopping",
+  "timestamp": 1750963759338,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "020741e4-2cbe-4455-97e8-27e2d2f6df61",
+      "name": "Sturdy Offset Wrench Grips Tight",
+      "category": "tools",
+      "price": 25.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "product_detail_related",
+    "value": 25.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 520550,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/product/59a91997-1077-4df0-97a7-0d05dea0042b?feature=product_detail_related",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "4ead2847-d413-4978-b0f2-53a44d571796",
+  "app_id": "shopping",
+  "timestamp": 1750963759338,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "9f5d5280-76ef-43fa-af68-f0ba26a5f640",
+      "name": "Durable Steel Axe for Chopping",
+      "category": "tools",
+      "price": 21.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "product_detail_related",
+    "value": 21.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 520550,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/product/59a91997-1077-4df0-97a7-0d05dea0042b?feature=product_detail_related",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "add_to_cart",
+  "event_id": "5ce371ed-c5b9-4ce7-b720-4947ca09f318",
+  "app_id": "shopping",
+  "timestamp": 1750963760624,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "item_id": "59a91997-1077-4df0-97a7-0d05dea0042b",
+      "item_name": "Sturdy Steel Saw Slices Wood Smoothly",
+      "item_category": "tools",
+      "price": 22.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "event_category": "product_detail_related",
+    "currency": "USD",
+    "value": 22.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 521836,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/product/59a91997-1077-4df0-97a7-0d05dea0042b?feature=product_detail_related",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "872b31cc-bdc0-42a9-ad1b-754fd00dd8a3",
+  "app_id": "shopping",
+  "timestamp": 1750963763625,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "e3ba411e-c199-4933-a31f-5eb4260baa4a",
+      "name": "Italian Flavors Cookbook",
+      "category": "books",
+      "price": 25.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 25.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 524837,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "ad89b340-8190-48ea-97f8-8c0b8a3c5039",
+  "app_id": "shopping",
+  "timestamp": 1750963763625,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "b740e07e-f890-4ace-8c97-4dc4cf1d173b",
+      "name": "French Cuisine Mastery in Your Kitchen",
+      "category": "books",
+      "price": 19.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 19.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 524837,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "93791789-87b5-4861-b443-937a274a9d54",
+  "app_id": "shopping",
+  "timestamp": 1750963763625,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "5e1679f5-2a52-44be-8453-760bf61d43b4",
+      "name": "French Cookbook",
+      "category": "books",
+      "price": 42.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 42.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 524837,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "0cc9e003-eb45-4676-8b31-ae3a4dd00fd3",
+  "app_id": "shopping",
+  "timestamp": 1750963763625,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "31eef6b5-781e-4353-a851-d73ff9c22f9a",
+      "name": "Chinese Cuisine at Home Cookbook",
+      "category": "books",
+      "price": 52.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 52.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 524837,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "352838b0-be75-416b-91bb-e3dbe67bcbda",
+  "app_id": "shopping",
+  "timestamp": 1750963763625,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "2dc771b7-69ed-45d4-9a60-ce9f83ac25a4",
+      "name": "Explore Japan's Flavors at Home",
+      "category": "books",
+      "price": 25.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 25.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 524837,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "78482683-a969-41d6-999e-3ff287cc14e7",
+  "app_id": "shopping",
+  "timestamp": 1750963763626,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "c04c5c8e-d946-402a-a751-a3d33c124ccc",
+      "name": "Spicy Flavors of Indonesian Cuisine",
+      "category": "books",
+      "price": 38.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 38.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 524838,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "1fca8ab4-7b02-4399-b25b-36781a217b8a",
+  "app_id": "shopping",
+  "timestamp": 1750963763626,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "4f13bb6a-20f0-4067-a33d-6585b3cd26f2",
+      "name": "Spice Up Your Kitchen with Chinese",
+      "category": "books",
+      "price": 26.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 26.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 524838,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "c61b30b2-272a-4253-ae55-f000429045a8",
+  "app_id": "shopping",
+  "timestamp": 1750963763626,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "9cc46ed9-287c-4ce8-bdb5-8e1fed177dd5",
+      "name": "Master Classical Recipes",
+      "category": "books",
+      "price": 45.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 45.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 524838,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "fc829474-7de2-4ba4-9db2-4c2352e15325",
+  "app_id": "shopping",
+  "timestamp": 1750963764108,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "e3ba411e-c199-4933-a31f-5eb4260baa4a",
+      "name": "Italian Flavors Cookbook",
+      "category": "books",
+      "price": 25.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 25.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525320,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "98ef725d-ca43-42e2-be60-eb1e8aaefa54",
+  "app_id": "shopping",
+  "timestamp": 1750963764109,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "c04c5c8e-d946-402a-a751-a3d33c124ccc",
+      "name": "Spicy Flavors of Indonesian Cuisine",
+      "category": "books",
+      "price": 38.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 38.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525321,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "615a9838-edcb-4c7b-b310-6299b7f5e32e",
+  "app_id": "shopping",
+  "timestamp": 1750963764128,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "9cc46ed9-287c-4ce8-bdb5-8e1fed177dd5",
+      "name": "Master Classical Recipes",
+      "category": "books",
+      "price": 45.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 45.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525340,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "6ced1283-62c1-4845-9c0a-28d2ad9dfb8d",
+  "app_id": "shopping",
+  "timestamp": 1750963764129,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "2dc771b7-69ed-45d4-9a60-ce9f83ac25a4",
+      "name": "Explore Japan's Flavors at Home",
+      "category": "books",
+      "price": 25.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 25.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525341,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "097d2662-e524-4621-a9e0-5aa6a02e3444",
+  "app_id": "shopping",
+  "timestamp": 1750963764159,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "aee3290c-fe89-4606-916f-b59867dbcf04",
+      "name": "Moroccan Flavors Cookbook",
+      "category": "books",
+      "price": 27.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 27.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525371,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "a4d558a4-bfae-4291-bd77-143fdaf024dc",
+  "app_id": "shopping",
+  "timestamp": 1750963764159,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "9e663074-853f-45a4-a950-9419eaff5531",
+      "name": "Spanish Flavors Cookbook",
+      "category": "books",
+      "price": 49.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 49.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525371,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "c5062979-49db-44ba-9667-23127b8c9b7f",
+  "app_id": "shopping",
+  "timestamp": 1750963764193,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "460afbac-6cc5-4c84-b0a2-ddce67286e37",
+      "name": "Spicy Thai Home Cooking Cookbook",
+      "category": "books",
+      "price": 42.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 42.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525405,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "5a65d13d-78da-420b-91a0-78ce71eda1fb",
+  "app_id": "shopping",
+  "timestamp": 1750963764193,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "e093925f-ea8c-4409-a00f-3d725cc463fb",
+      "name": "Classic Swedish Cooking Recipes",
+      "category": "books",
+      "price": 54.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 54.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525405,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "0a807fd2-a5c8-4f8b-9730-e984a7fe0e6d",
+  "app_id": "shopping",
+  "timestamp": 1750963764237,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "a228856e-ed94-48e3-9af3-575d20565bde",
+      "name": "A Taste of Turkey",
+      "category": "books",
+      "price": 21.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 21.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525449,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "8c8de61f-0f65-4e50-a786-c43f66da008c",
+  "app_id": "shopping",
+  "timestamp": 1750963764237,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "589823cc-89f2-4bd5-8cab-e89478f530ea",
+      "name": "Spicy Thai Cuisine Cookbook",
+      "category": "books",
+      "price": 47.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 47.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525449,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "51cbc53f-922d-4b3e-90d6-a02a0ba19aac",
+  "app_id": "shopping",
+  "timestamp": 1750963764282,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "5fd9f9b7-e6e4-468d-93b8-fa984f66cde3",
+      "name": "Taste of Turkey Cookbook",
+      "category": "books",
+      "price": 15.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 15.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525494,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "d3e76340-04cd-4e4d-b5db-b138151acecf",
+  "app_id": "shopping",
+  "timestamp": 1750963764282,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "f0b502a3-9b02-4dff-9898-97ce83a4fb81",
+      "name": "Australia's Top Sights Revealed",
+      "category": "books",
+      "price": 15.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 15.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525494,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "09c82b20-48fe-45ff-95cb-8d1984e00f2a",
+  "app_id": "shopping",
+  "timestamp": 1750963764368,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "4f9e1247-5342-4a79-ae6d-e53d083840a8",
+      "name": "Discover Britain's Hidden Gems Travel Guide",
+      "category": "books",
+      "price": 15.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 15.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525580,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "142b3078-a640-46d5-9585-d2f0e341ce02",
+  "app_id": "shopping",
+  "timestamp": 1750963764368,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "b55e794f-1137-4de2-bcea-806041e080e6",
+      "name": "Discover China Travel Guide",
+      "category": "books",
+      "price": 10.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 10.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525580,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "ecdabcec-2db8-4b7a-817c-493bf7ab8aba",
+  "app_id": "shopping",
+  "timestamp": 1750963764401,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "84ab276d-9713-409f-861e-35502d6dc64a",
+      "name": "Discover China's Wonders Travel Guide",
+      "category": "books",
+      "price": 14.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 14.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525613,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "2bfe3fee-3412-4219-bb6c-099c6e84c434",
+  "app_id": "shopping",
+  "timestamp": 1750963764401,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "4adabef5-293b-42c0-b6d1-1cf853f6391d",
+      "name": "Ancient China Travels Guidebook",
+      "category": "books",
+      "price": 10.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 10.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525613,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "4d53e8f5-8cc3-4a51-b2c2-5fa99a184f30",
+  "app_id": "shopping",
+  "timestamp": 1750963764420,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "5d37a44b-d121-426e-b528-59e603ba5923",
+      "name": "Egypt Travel Guide",
+      "category": "books",
+      "price": 11.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 11.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525632,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "21ef7c66-ab0b-4852-9cd8-5cdde50db297",
+  "app_id": "shopping",
+  "timestamp": 1750963764421,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "53ce7597-bb59-45e0-a3a3-ca3ef6f7ce1c",
+      "name": "Experience France's Allure and Flavors",
+      "category": "books",
+      "price": 11.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 11.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525633,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "2958f441-cbc0-4602-9723-30275d6d91c2",
+  "app_id": "shopping",
+  "timestamp": 1750963764458,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "468f0798-8c51-4846-b8ee-c9fea3a32cf4",
+      "name": "Wander Through Greece's Hidden Gems",
+      "category": "books",
+      "price": 12.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 12.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525670,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "029a2438-77d0-4549-a826-460338f2a4d2",
+  "app_id": "shopping",
+  "timestamp": 1750963764458,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "2a372402-5ea1-42cb-b374-0f6c10200fcc",
+      "name": "Adventure Awaits in Greece",
+      "category": "books",
+      "price": 13.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 13.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525670,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "91137b0b-97de-4411-9fc2-4f318efdd7d0",
+  "app_id": "shopping",
+  "timestamp": 1750963764491,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "1dddc877-52ac-480c-b786-2dbd2be70c04",
+      "name": "A Taste of Iceland's Wonders",
+      "category": "books",
+      "price": 12.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 12.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525703,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "7f8c9a88-6c2f-4fe5-91f7-931d29a5bd82",
+  "app_id": "shopping",
+  "timestamp": 1750963764491,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "ac099a60-9187-4d4f-97b4-6bdfb14ba521",
+      "name": "Immerse Yourself in Iceland''s Wonders",
+      "category": "books",
+      "price": 11.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 11.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525703,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "0ba322d9-a262-4ba3-8320-12390037cccc",
+  "app_id": "shopping",
+  "timestamp": 1750963764529,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "6095dabe-0311-476c-b537-84f6f3dc2d75",
+      "name": "Wander Through Italy's Charm",
+      "category": "books",
+      "price": 14.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 14.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525741,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "21a69921-02d6-4111-b36d-59e17b5aac53",
+  "app_id": "shopping",
+  "timestamp": 1750963764529,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "ec02b332-05a5-40dd-ae9d-2b0672baaa6e",
+      "name": "Vivid Japan Travel Adventures",
+      "category": "books",
+      "price": 15.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 15.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525741,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "83b12545-8518-42c5-9025-e6e232ab28b8",
+  "app_id": "shopping",
+  "timestamp": 1750963764618,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "62206a61-b821-47ea-be0c-c4fbf57e091e",
+      "name": "Ancient Secrets of Mexico Travel Guide",
+      "category": "books",
+      "price": 12.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 12.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525830,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "1e9dc089-4b28-4a68-a08b-f90a72eddbe9",
+  "app_id": "shopping",
+  "timestamp": 1750963764619,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "ef2bc846-fed1-4d6b-a9bb-e50c6961f254",
+      "name": "Safari Dreams",
+      "category": "books",
+      "price": 15.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 15.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525831,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "c8b48df2-9b32-4811-bc02-3fc4d5f4ba2f",
+  "app_id": "shopping",
+  "timestamp": 1750963764651,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "a7aeba8c-1feb-4f9c-94d8-031612c55fb8",
+      "name": "Discover Russia's Hidden Gems Guidebook",
+      "category": "books",
+      "price": 15.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 15.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525863,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "85b6d1f6-4ce0-4a98-9eaa-0a2405aa5d42",
+  "app_id": "shopping",
+  "timestamp": 1750963764651,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "fd34b35b-de76-496e-89f1-6ef65969e1a4",
+      "name": "Wander Mexico's Hidden Treasures",
+      "category": "books",
+      "price": 15.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 15.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525863,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "0590e8ca-1108-4370-bd8c-c01ce5bfa3da",
+  "app_id": "shopping",
+  "timestamp": 1750963764676,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "47707417-48c4-4faa-84ee-a06414d29e46",
+      "name": "A Taste of Spanish Wonders",
+      "category": "books",
+      "price": 9.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 9.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525888,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "65a8e850-cf71-4bf4-88fd-2688068d01e1",
+  "app_id": "shopping",
+  "timestamp": 1750963764676,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "e53a6570-3a3f-4ca8-b6dc-8ff378bca757",
+      "name": "Immerse Yourself in Sweden''s Wonders",
+      "category": "books",
+      "price": 12.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 12.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525888,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "39a5e837-bd02-4636-9f46-b7e43c4913a3",
+  "app_id": "shopping",
+  "timestamp": 1750963764712,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "5c7c00f5-37fa-4fab-95f8-f6982401f762",
+      "name": "Discover Scenic Beauty",
+      "category": "books",
+      "price": 11.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 11.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 525924,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "d6d8827e-af54-49e7-a524-57c3a7f47c6d",
+  "app_id": "shopping",
+  "timestamp": 1750963774675,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "a7aeba8c-1feb-4f9c-94d8-031612c55fb8",
+      "name": "Discover Russia's Hidden Gems Guidebook",
+      "category": "books",
+      "price": 15.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 15.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 535887,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "b9c248fd-b159-4275-ae88-dcf36d5a41b3",
+  "app_id": "shopping",
+  "timestamp": 1750963774676,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "fd34b35b-de76-496e-89f1-6ef65969e1a4",
+      "name": "Wander Mexico's Hidden Treasures",
+      "category": "books",
+      "price": 15.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 15.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 535888,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "a805e256-5a9e-4335-9895-09977f02dd00",
+  "app_id": "shopping",
+  "timestamp": 1750963774712,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "62206a61-b821-47ea-be0c-c4fbf57e091e",
+      "name": "Ancient Secrets of Mexico Travel Guide",
+      "category": "books",
+      "price": 12.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 12.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 535924,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "26bfa7f7-0b30-4186-98a7-c0be39e31d1b",
+  "app_id": "shopping",
+  "timestamp": 1750963774712,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "ef2bc846-fed1-4d6b-a9bb-e50c6961f254",
+      "name": "Safari Dreams",
+      "category": "books",
+      "price": 15.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 15.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 535924,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "af5cf3d8-c6a0-4f03-8a1f-461b927c27c6",
+  "app_id": "shopping",
+  "timestamp": 1750963774747,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "6095dabe-0311-476c-b537-84f6f3dc2d75",
+      "name": "Wander Through Italy's Charm",
+      "category": "books",
+      "price": 14.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 14.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 535959,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "50f716f1-2153-4381-9393-3f957d273d7d",
+  "app_id": "shopping",
+  "timestamp": 1750963774747,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "ec02b332-05a5-40dd-ae9d-2b0672baaa6e",
+      "name": "Vivid Japan Travel Adventures",
+      "category": "books",
+      "price": 15.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 15.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 535959,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "d46c7c5f-f2c3-45f2-9b18-a8e883f90cdf",
+  "app_id": "shopping",
+  "timestamp": 1750963774782,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "1dddc877-52ac-480c-b786-2dbd2be70c04",
+      "name": "A Taste of Iceland's Wonders",
+      "category": "books",
+      "price": 12.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 12.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 535994,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "f4a4f246-865c-4d02-9e37-f8fd8b2bea43",
+  "app_id": "shopping",
+  "timestamp": 1750963774782,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "ac099a60-9187-4d4f-97b4-6bdfb14ba521",
+      "name": "Immerse Yourself in Iceland''s Wonders",
+      "category": "books",
+      "price": 11.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 11.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 535994,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "14aeebbd-8bb8-4c7d-8153-7baad18c31d1",
+  "app_id": "shopping",
+  "timestamp": 1750963774822,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "468f0798-8c51-4846-b8ee-c9fea3a32cf4",
+      "name": "Wander Through Greece's Hidden Gems",
+      "category": "books",
+      "price": 12.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 12.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536034,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "c4d73362-1543-4144-a3ba-3a16f3aa11ac",
+  "app_id": "shopping",
+  "timestamp": 1750963774822,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "2a372402-5ea1-42cb-b374-0f6c10200fcc",
+      "name": "Adventure Awaits in Greece",
+      "category": "books",
+      "price": 13.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 13.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536034,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "4e8b3fee-7eb6-4f21-9904-7f2e64df72f9",
+  "app_id": "shopping",
+  "timestamp": 1750963774871,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "5d37a44b-d121-426e-b528-59e603ba5923",
+      "name": "Egypt Travel Guide",
+      "category": "books",
+      "price": 11.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 11.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536083,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "3772e536-4354-421b-b8ba-a17929e8692b",
+  "app_id": "shopping",
+  "timestamp": 1750963774871,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "53ce7597-bb59-45e0-a3a3-ca3ef6f7ce1c",
+      "name": "Experience France's Allure and Flavors",
+      "category": "books",
+      "price": 11.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 11.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536083,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "f180917e-5a6c-42d1-a7ea-1bc337f0875e",
+  "app_id": "shopping",
+  "timestamp": 1750963774923,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "84ab276d-9713-409f-861e-35502d6dc64a",
+      "name": "Discover China's Wonders Travel Guide",
+      "category": "books",
+      "price": 14.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 14.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536135,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "b2ae2a74-ebe1-4114-a15e-f66a5503f236",
+  "app_id": "shopping",
+  "timestamp": 1750963774923,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "4adabef5-293b-42c0-b6d1-1cf853f6391d",
+      "name": "Ancient China Travels Guidebook",
+      "category": "books",
+      "price": 10.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 10.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536135,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "674bf325-6654-490f-9727-b11346057c6b",
+  "app_id": "shopping",
+  "timestamp": 1750963774984,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "4f9e1247-5342-4a79-ae6d-e53d083840a8",
+      "name": "Discover Britain's Hidden Gems Travel Guide",
+      "category": "books",
+      "price": 15.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 15.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536196,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "1f97a584-926f-493b-9f01-bb84a61e4693",
+  "app_id": "shopping",
+  "timestamp": 1750963774984,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "b55e794f-1137-4de2-bcea-806041e080e6",
+      "name": "Discover China Travel Guide",
+      "category": "books",
+      "price": 10.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 10.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536196,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "0fa7e85e-599c-4fa3-9a83-485665be9224",
+  "app_id": "shopping",
+  "timestamp": 1750963775546,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "5fd9f9b7-e6e4-468d-93b8-fa984f66cde3",
+      "name": "Taste of Turkey Cookbook",
+      "category": "books",
+      "price": 15.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 15.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536758,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "3b8d9423-d7a7-4d2e-8a12-030fead85178",
+  "app_id": "shopping",
+  "timestamp": 1750963775547,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "f0b502a3-9b02-4dff-9898-97ce83a4fb81",
+      "name": "Australia's Top Sights Revealed",
+      "category": "books",
+      "price": 15.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 15.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536759,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "349f134e-0b3f-41a3-9422-9f860d870ad2",
+  "app_id": "shopping",
+  "timestamp": 1750963775567,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "a228856e-ed94-48e3-9af3-575d20565bde",
+      "name": "A Taste of Turkey",
+      "category": "books",
+      "price": 21.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 21.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536779,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "50f26610-c821-4203-816b-4ffdd9c71a75",
+  "app_id": "shopping",
+  "timestamp": 1750963775567,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "589823cc-89f2-4bd5-8cab-e89478f530ea",
+      "name": "Spicy Thai Cuisine Cookbook",
+      "category": "books",
+      "price": 47.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 47.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536779,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "1c9486c5-0ec0-42fa-ae2e-0e38cf0b06a4",
+  "app_id": "shopping",
+  "timestamp": 1750963775593,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "460afbac-6cc5-4c84-b0a2-ddce67286e37",
+      "name": "Spicy Thai Home Cooking Cookbook",
+      "category": "books",
+      "price": 42.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 42.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536805,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "40d32eed-1634-4e83-bbe1-076b14a2745c",
+  "app_id": "shopping",
+  "timestamp": 1750963775593,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "e093925f-ea8c-4409-a00f-3d725cc463fb",
+      "name": "Classic Swedish Cooking Recipes",
+      "category": "books",
+      "price": 54.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 54.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536805,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "22e6233e-da5b-4cbb-aaec-d39ac98f4645",
+  "app_id": "shopping",
+  "timestamp": 1750963775629,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "aee3290c-fe89-4606-916f-b59867dbcf04",
+      "name": "Moroccan Flavors Cookbook",
+      "category": "books",
+      "price": 27.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 27.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536841,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "321b57f1-c511-4856-87e8-b4dab31a9a4f",
+  "app_id": "shopping",
+  "timestamp": 1750963775629,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "9e663074-853f-45a4-a950-9419eaff5531",
+      "name": "Spanish Flavors Cookbook",
+      "category": "books",
+      "price": 49.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 49.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536841,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "5df42571-ede3-4eb0-8b82-36bf3ada1140",
+  "app_id": "shopping",
+  "timestamp": 1750963775654,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "9cc46ed9-287c-4ce8-bdb5-8e1fed177dd5",
+      "name": "Master Classical Recipes",
+      "category": "books",
+      "price": 45.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 45.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536866,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "92f8acd3-6f50-40c6-909d-9f47f9b0ff20",
+  "app_id": "shopping",
+  "timestamp": 1750963775654,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "2dc771b7-69ed-45d4-9a60-ce9f83ac25a4",
+      "name": "Explore Japan's Flavors at Home",
+      "category": "books",
+      "price": 25.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 25.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536866,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "61d41fea-51b3-48c7-a23d-be56b1bb3181",
+  "app_id": "shopping",
+  "timestamp": 1750963775692,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "e3ba411e-c199-4933-a31f-5eb4260baa4a",
+      "name": "Italian Flavors Cookbook",
+      "category": "books",
+      "price": 25.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 25.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536904,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "aab59abf-e22f-4b75-9929-badf6c2f1276",
+  "app_id": "shopping",
+  "timestamp": 1750963775693,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "c04c5c8e-d946-402a-a751-a3d33c124ccc",
+      "name": "Spicy Flavors of Indonesian Cuisine",
+      "category": "books",
+      "price": 38.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 38.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536905,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "5beb88ca-0ae8-4634-8c92-e502984e4e28",
+  "app_id": "shopping",
+  "timestamp": 1750963775718,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "b740e07e-f890-4ace-8c97-4dc4cf1d173b",
+      "name": "French Cuisine Mastery in Your Kitchen",
+      "category": "books",
+      "price": 19.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 19.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536930,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "79f9f0e1-46c0-46f2-9b91-50b41ab69080",
+  "app_id": "shopping",
+  "timestamp": 1750963775718,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "5e1679f5-2a52-44be-8453-760bf61d43b4",
+      "name": "French Cookbook",
+      "category": "books",
+      "price": 42.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 42.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536930,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "2c4ceabf-88be-4dde-ba26-151d2edd27b2",
+  "app_id": "shopping",
+  "timestamp": 1750963775760,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "31eef6b5-781e-4353-a851-d73ff9c22f9a",
+      "name": "Chinese Cuisine at Home Cookbook",
+      "category": "books",
+      "price": 52.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 52.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536972,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "f7b8f5cf-3b5f-4b38-bc7a-158218ff5909",
+  "app_id": "shopping",
+  "timestamp": 1750963775760,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "4f13bb6a-20f0-4067-a33d-6585b3cd26f2",
+      "name": "Spice Up Your Kitchen with Chinese",
+      "category": "books",
+      "price": 26.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 26.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 536972,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "3f48edeb-d2b3-46ba-8364-6253ece755a8",
+  "app_id": "shopping",
+  "timestamp": 1750963793232,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "e3ba411e-c199-4933-a31f-5eb4260baa4a",
+      "name": "Italian Flavors Cookbook",
+      "category": "books",
+      "price": 25.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 25.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 554444,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "495276b4-e13d-41bf-a184-1f870290d8f8",
+  "app_id": "shopping",
+  "timestamp": 1750963793233,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "c04c5c8e-d946-402a-a751-a3d33c124ccc",
+      "name": "Spicy Flavors of Indonesian Cuisine",
+      "category": "books",
+      "price": 38.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 38.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 554445,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "3239efb8-e76b-483a-a27c-f87d97780289",
+  "app_id": "shopping",
+  "timestamp": 1750963793296,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "9cc46ed9-287c-4ce8-bdb5-8e1fed177dd5",
+      "name": "Master Classical Recipes",
+      "category": "books",
+      "price": 45.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 45.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 554508,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "09413a8e-dca3-4fe2-8545-14a531ac991f",
+  "app_id": "shopping",
+  "timestamp": 1750963793297,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "2dc771b7-69ed-45d4-9a60-ce9f83ac25a4",
+      "name": "Explore Japan's Flavors at Home",
+      "category": "books",
+      "price": 25.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 25.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 554509,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "1c87619b-7693-4233-9cbd-4a2d947adb10",
+  "app_id": "shopping",
+  "timestamp": 1750963793372,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "aee3290c-fe89-4606-916f-b59867dbcf04",
+      "name": "Moroccan Flavors Cookbook",
+      "category": "books",
+      "price": 27.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 27.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 554584,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "07b47eb6-13af-4184-ad22-b92691df55a4",
+  "app_id": "shopping",
+  "timestamp": 1750963793372,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "9e663074-853f-45a4-a950-9419eaff5531",
+      "name": "Spanish Flavors Cookbook",
+      "category": "books",
+      "price": 49.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 49.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 554584,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "510ba840-bb6e-4bad-af7c-51bb22dc4ba7",
+  "app_id": "shopping",
+  "timestamp": 1750963793525,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "460afbac-6cc5-4c84-b0a2-ddce67286e37",
+      "name": "Spicy Thai Home Cooking Cookbook",
+      "category": "books",
+      "price": 42.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 42.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 554737,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
+{
+  "event_type": "product_exposure",
+  "event_id": "3c5d8423-5371-4b3b-ad5e-38130f0ffa53",
+  "app_id": "shopping",
+  "timestamp": 1750963793525,
+  "host_name": "localhost",
+  "locale": "en-US",
+  "system_language": "en",
+  "country_code": "US",
+  "zone_offset": -14400000,
+  "make": "Gecko",
+  "screen_height": 982,
+  "viewport_width": 1174,
+  "sdk_name": "aws-solution-clickstream-sdk",
+  "sdk_version": "0.12.1",
+  "items": [
+    {
+      "id": "e093925f-ea8c-4409-a00f-3d725cc463fb",
+      "name": "Classic Swedish Cooking Recipes",
+      "category": "books",
+      "price": 54.99
+    }
+  ],
+  "user": {
+    "_user_first_touch_timestamp": {
+      "value": 1750739207140,
+      "set_timestamp": 1750739207140
+    }
+  },
+  "attributes": {
+    "currency": "USD",
+    "event_category": "category_detail_rank",
+    "value": 54.99,
+    "userId": "380",
+    "username": "user380",
+    "email": "michael.smith@example.com",
+    "firstName": "Michael",
+    "lastName": "Smith",
+    "gender": "M",
+    "age": 28,
+    "persona": "instruments_books_electronics",
+    "_traffic_source_source": "amazon",
+    "_traffic_source_medium": "cpc",
+    "_traffic_source_campaign": "summer_promotion",
+    "_traffic_source_campaign_id": "summer_promotion_01",
+    "_traffic_source_term": "running_shoes",
+    "_traffic_source_content": "banner_ad_1",
+    "_traffic_source_clid": "amazon_ad_123",
+    "_traffic_source_clid_platform": "amazon_ads",
+    "_session_id": "bee3441d-20250626-184038788",
+    "_session_start_timestamp": 1750963238788,
+    "_session_duration": 554737,
+    "_session_number": 15,
+    "_page_title": "Retail Demo Store",
+    "_page_url": "http://localhost:8080/category/books",
+    "_latest_referrer": "http://localhost:8080/category/footwear",
+    "_latest_referrer_host": "localhost:8080"
+  }
+}
