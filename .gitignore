@@ -5,6 +5,9 @@ dist/
 .cache/
 .DS_Store
 
+#Folders
+QFrontEnd/
+
 # Logs
 *.log
 npm-debug.log*
