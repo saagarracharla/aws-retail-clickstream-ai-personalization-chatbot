@@ -5,11 +5,10 @@ firehose = boto3.client('firehose')
 
 FIELDS_TO_REMOVE = ['device_id', 'unique_id', 'platform', 'screen_width', 'viewport_height']
 MAIN_STREAM = 'ClickStream-clean-partitioned'
-FALLBACK_STREAM = 'PUT-S3-YCdPt'
+FALLBACK_STREAM = 'ClickStream-fallback'
 
 def lambda_handler(event, context):
     failed = []
-    success_count = 0
 
     try:
         records = json.loads(event['body'])
@@ -19,7 +18,6 @@ def lambda_handler(event, context):
         for record in records:
             user_id = record.get('attributes', {}).get('userId')
 
-            # Remove unwanted fields
             for field in FIELDS_TO_REMOVE:
                 record.pop(field, None)
 
@@ -39,26 +37,23 @@ def lambda_handler(event, context):
                         Record={'Data': data_json}
                     )
 
-                success_count += 1
-
             except Exception as firehose_err:
                 print("🔥 put_record failed:", str(firehose_err))
                 failed.append({'record': record, 'error': str(firehose_err)})
 
-        # Always return 200 with details
-        response_body = {
-            'message': 'Processed records',
-            'successful_records': success_count,
-            'failed_records': failed
-        }
-
-        return {
-            'statusCode': 200,
-            'body': json.dumps(response_body)
-        }
+        if failed:
+            return {
+                'statusCode': 500,
+                'body': json.dumps({'failed_records': failed})
+            }
+        else:
+            return {
+                'statusCode': 200,
+                'body': json.dumps('All events sent successfully')
+            }
 
     except Exception as e:
-        print("💥 Lambda-level error:", str(e))
+        print("❌ Lambda-level error:", str(e))
         return {
             'statusCode': 500,
             'body': json.dumps({'error': str(e)})
