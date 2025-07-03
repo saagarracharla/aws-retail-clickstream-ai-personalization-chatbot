@@ -21,7 +21,7 @@ def lambda_handler(event, context):
             for field in FIELDS_TO_REMOVE:
                 record.pop(field, None)
 
-            data_json = json.dumps(record, indent=2) + '\n'
+            data_json = json.dumps(record) + '\n'
 
             try:
                 if user_id:
