@@ -1,60 +1,52 @@
 import json
 import boto3
+import urllib.parse
 
-firehose = boto3.client('firehose')
-
-FIELDS_TO_REMOVE = ['device_id', 'unique_id', 'platform', 'screen_width', 'viewport_height']
-MAIN_STREAM = 'ClickStream-clean-partitioned'
-FALLBACK_STREAM = 'ClickStream-fallback'
+s3 = boto3.client('s3')
+dynamodb = boto3.resource('dynamodb')
+table = dynamodb.Table('UserPersonas')
 
 def lambda_handler(event, context):
-    failed = []
+    for record in event['Records']:
+        bucket = record['s3']['bucket']['name']
+        key = urllib.parse.unquote_plus(record['s3']['object']['key'])
+        print("Bucket:", bucket)
+        print("Key:", key)
 
-    try:
-        records = json.loads(event['body'])
-        if isinstance(records, dict):
-            records = [records]
+        response = s3.get_object(Bucket=bucket, Key=key)
+        content = response['Body'].read().decode('utf-8')
 
-        for record in records:
-            user_id = record.get('attributes', {}).get('userId')
-
-            for field in FIELDS_TO_REMOVE:
-                record.pop(field, None)
-
-            data_json = json.dumps(record) + '\n'
-
+        # The file may contain multiple JSON objects separated by newlines
+        for line in content.strip().splitlines():
             try:
+                data = json.loads(line)
+
+                attributes = data.get("attributes", {})
+                user_id = attributes.get("userId")
+                first_name = attributes.get("firstName")
+                last_name = attributes.get("lastName")
+                gender = attributes.get("gender")
+                age = attributes.get("age")
+                persona = attributes.get("persona")
+
                 if user_id:
-                    print("✅ Sending to main stream for userId:", user_id)
-                    firehose.put_record(
-                        DeliveryStreamName=MAIN_STREAM,
-                        Record={'Data': data_json}
-                    )
+                    table.put_item(Item={
+                        'userID': user_id,
+                        'firstName': first_name,
+                        'lastName': last_name,
+                        'gender': gender,
+                        'age': age,
+                        'persona': persona
+                    })
+                    print(f"Stored/Updated user {user_id}")
                 else:
-                    print("⚠️ Missing userId — sending to fallback stream")
-                    firehose.put_record(
-                        DeliveryStreamName=FALLBACK_STREAM,
-                        Record={'Data': data_json}
-                    )
+                    print("Skipped record: No userId")
 
-            except Exception as firehose_err:
-                print("🔥 put_record failed:", str(firehose_err))
-                failed.append({'record': record, 'error': str(firehose_err)})
+            except Exception as e:
+                print(f"Error processing record: {str(e)}")
 
-        if failed:
-            return {
-                'statusCode': 500,
-                'body': json.dumps({'failed_records': failed})
-            }
-        else:
-            return {
-                'statusCode': 200,
-                'body': json.dumps('All events sent successfully')
-            }
+    return {
+        'statusCode': 200,
+        'body': json.dumps('Processed user personas')
+    }
 
-    except Exception as e:
-        print("❌ Lambda-level error:", str(e))
-        return {
-            'statusCode': 500,
-            'body': json.dumps({'error': str(e)})
-        }
