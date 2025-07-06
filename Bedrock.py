@@ -29,17 +29,11 @@ def extract_event(event_type, data):
             "category": item.get("category"),
             "price": item.get("price")
         }
-    elif event_type == "add_to_cart":
+    elif event_type in ["add_to_cart", "remove_from_cart"]:
         return {
             "id": item.get("item_id") or item.get("id"),
             "name": item.get("item_name") or item.get("name"),
             "category": item.get("item_category") or item.get("category"),
-            "price": item.get("price")
-        }
-    elif event_type == "remove_from_cart":
-        return {
-            "id": item.get("item_id") or item.get("id"),
-            "name": item.get("item_name") or item.get("name"),
             "price": item.get("price")
         }
     else:
@@ -100,17 +94,21 @@ def lambda_handler(event, context):
                 events = user.get('events', {})
                 cart = user.get('cart', [])
 
-                # Append to events log
-                events.setdefault(event_type, [])
-                events[event_type].append(event_data)
+                # Log event only if NOT cart related
+                if event_type not in ["add_to_cart", "remove_from_cart"]:
+                    events.setdefault(event_type, [])
+                    events[event_type].append(event_data)
 
                 # Handle cart logic
                 if event_type == "add_to_cart":
-                    cart.append(event_data)
-                    print(f"Added to cart for user {user_id}: {event_data}")
+                    if not any(i["id"] == event_data["id"] for i in cart):
+                        cart.append(event_data)
+                        print(f"✅ Added to cart for user {user_id}: {event_data}")
+                    else:
+                        print(f"⚠️ Item already in cart for user {user_id}: {event_data['id']}")
                 elif event_type == "remove_from_cart":
                     cart = [i for i in cart if i.get("id") != event_data.get("id")]
-                    print(f"Removed from cart for user {user_id}: {event_data.get('id')}")
+                    print(f"🗑️ Removed from cart for user {user_id}: {event_data.get('id')}")
 
                 # Save back
                 table.put_item(Item={
@@ -123,12 +121,12 @@ def lambda_handler(event, context):
                     'events': events,
                     'cart': cart
                 })
-                print(f"Updated user {user_id} with event {event_type}")
+                print(f"✅ Updated user {user_id} with event {event_type}")
 
             except Exception as e:
-                print(f"Error processing record: {str(e)}")
+                print(f"❌ Error processing record: {str(e)}")
 
     return {
         'statusCode': 200,
-        'body': json.dumps('Processed user personas & cart')
+        'body': json.dumps('Processed user personas & cart (without duplicating cart events)')
     }
