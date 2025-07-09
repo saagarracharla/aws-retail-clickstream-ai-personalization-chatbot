@@ -13,7 +13,7 @@ import { ApiLib } from '@src/api'
 import dayjs from 'dayjs'
 import React, { useCallback, useState } from 'react'
 import { FlatList, RefreshControl, StyleProp, TextStyle, View, ViewStyle } from 'react-native'
-import { NeedLogin } from '../'
+import { NeedLogin } from '..'
 import { BorderLine, RenderHTML, TextWithIconPress } from '../common'
 export interface NotificationListProps {
   /**

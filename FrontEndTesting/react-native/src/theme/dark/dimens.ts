@@ -4,7 +4,7 @@
  */
 
 import lightDimens from '../light/dimens'
-import { Dimensions } from './../types'
+import { Dimensions } from '../types'
 const dimens: Dimensions = {
   ...lightDimens
 }
