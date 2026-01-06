@@ -1,45 +1,55 @@
-# Node.js
-node_modules/
-dist/
-.env
-.cache/
-.DS_Store
-
-#Folders
-
-
-
 # Logs
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# macOS system files
-.DS_Store
-.AppleDouble
-.LSOverride
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
 
-# OS file
-Thumbs.db
+# Dependencies
+node_modules/
+jspm_packages/
 
-# Editor directories and files
-.idea/
-.vscode/
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-
-# Test coverage
-coverage/
-*.lcov
-
-# Build output
+# Build outputs
+dist/
 build/
+.next/
 out/
 
-# Misc
-*.tgz
-*.tsbuildinfo
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# AWS
+.aws/
+*.pem
+
+# Docker
+.dockerignore
+
+# Temporary files
+*.tmp
+*.temp
