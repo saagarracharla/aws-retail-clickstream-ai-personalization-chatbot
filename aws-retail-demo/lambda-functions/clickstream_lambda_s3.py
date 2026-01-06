@@ -4,7 +4,7 @@ import datetime
 import uuid
 
 s3 = boto3.client('s3')
-BUCKET_NAME = 'clickstream-data-saagar-125667709386'
+BUCKET_NAME = 'clickstream-data-bucket-name'
 
 def lambda_handler(event, context):
     try:

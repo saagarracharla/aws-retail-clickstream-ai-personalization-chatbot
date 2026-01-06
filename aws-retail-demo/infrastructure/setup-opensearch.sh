@@ -20,7 +20,7 @@ aws opensearch create-domain \
                     "AWS": "*"
                 },
                 "Action": "es:*",
-                "Resource": "arn:aws:es:ca-central-1:125667709386:domain/product-recommendations/*"
+                "Resource": "arn:aws:es:ca-central-1:YOUR_ACCOUNT_ID:domain/product-recommendations/*"
             }
         ]
     }' \
