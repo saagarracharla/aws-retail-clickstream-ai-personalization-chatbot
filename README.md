@@ -70,7 +70,12 @@ Content-Type: application/json
 
 {
   "userID": "user-123",
-  "question": "What electronics would you recommend based on my browsing history?"
+  "question": "What electronics would you recommend for camping?"
+}
+
+# Response:
+{
+  "answer": "Based on your outdoor interests, I'd recommend: 1) A portable power bank (20,000mAh) to keep devices charged, 2) A waterproof Bluetooth speaker for entertainment, 3) LED camping lanterns with USB charging, 4) A rugged smartphone case for protection, and 5) A portable solar charger for extended trips. These items are durable, weather-resistant, and perfect for outdoor adventures!"
 }
 ```
 
@@ -127,14 +132,6 @@ aws-retail-demo/
 - Containerized deployment with Docker and ECS
 - CI/CD pipelines with automated testing and deployment
 - Monitoring and observability with CloudWatch
-
-## 🔮 Technical Roadmap
-
-- [ ] **Advanced Analytics**: Real-time dashboard with Kinesis and QuickSight
-- [ ] **A/B Testing Framework**: Automated experimentation platform
-- [ ] **Multi-Region Deployment**: Global CDN with edge computing
-- [ ] **Advanced AI**: Custom ML models with SageMaker integration
-- [ ] **Mobile Applications**: React Native with offline capabilities
 
 ---
 
